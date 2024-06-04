@@ -15,3 +15,12 @@ Implemented examples include:
 
 Other possibilities include:
 * Alter path-finding curves to be more varied or smooth.
+
+Please notice PathPlus is still a work in progress :)
+
+Spceial thanks to TabularElf, Juju Adams, FoxyofLegend, Atlastar, and the following resources:
+
+https://qroph.github.io/2018/07/30/smooth-paths-using-catmull-rom-splines.html
+https://pomax.github.io/bezierinfo
+The NURBS book
+https://www.codeproject.com/Articles/1095142/Generate-and-understand-NURBS-curves
