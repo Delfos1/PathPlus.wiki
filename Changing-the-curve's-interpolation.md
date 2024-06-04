@@ -10,7 +10,7 @@ To set the curve as a Bezier curve, you only need to write:
 
 `new_path.SetBezier()`
 
-This will append handles to every point in the polyline. The handles are called "h1" and "h2" and can be modified with special setter functions.
+This will append handles to every point in the polyline. The handles are called `h1` and `h2` and can be modified with special setter functions.
 
 ***
 # Catmull-Rom Curves
