@@ -14,5 +14,5 @@ Providing either one of these elements will generate the counter part. They can 
 
 `new_path.polyline`
 
-Additionally a third collection will be created after assigning a new interpolation. This collection is called 'cache' and it contains several interpolated points along the line. When exporting the PathPlus, this is the collection that will be transformed into a path.
 
+Additionally a third collection will be created after assigning a new interpolation. This collection is called 'cache' and it contains several interpolated points along the line. When exporting the PathPlus, this is the collection that will be transformed into a path.
