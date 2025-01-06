@@ -1,0 +1,59 @@
+Bezier curves have their own special functions for handling the .. well.. handles.
+
+Handles are defined like the following:
+
+(pointA)--->(h1) .......... (h2)<--(pointB)-->(h1) .......  (h2)<---(pointC)
+
+Handles can be symmetric (both sides have the same length) and continuous (they are diametrically opposed to each-other) or asymmetric and "broken".
+"Broken" handles will make a sharp corner.
+
+# Functions
+
+### ChangeBezierHandle(_n,x,y,_handle=true,_break = false,_symmetric = false)
+> Changes the position of a bezier handle
+
+`**_n** is the index of the point to which the Bezier handle belongs.
+**x and y** are the room space coordinates for the handle
+**_handle** determines which of the two handles are being changed, either with the flow (towards the next point) or against the flow (towards the previous point)
+**_break** determines if the handle will move independently (true) or if the other handle will change its angle to be diametrically opposed (false)
+**_symmetric** determines if the other handle will change its length to be equal (true) or not (false)`
+
+### ChangeRelativeBezierHandle(_n,x,y,_handle=true,_break = false,_symmetric = true)
+> Changes the position of a bezier handle to a position relative to its control point
+
+`**_n** is the index of the point to which the Bezier handle belongs.
+**x and y** are the coordinates relative to the control point for the handle
+**_handle** determines which of the two handles are being changed, either with the flow (towards the next point) or against the flow (towards the previous point)
+**_break** determines if the handle will move independently (true) or if the other handle will change its angle to be diametrically opposed (false)
+**_symmetric** determines if the other handle will change its length to be equal (true) or not (false)`
+
+### TranslateBezierHandle(_n,x,y,_handle=true,_break = false,_symmetric = true)
+> Translates the position of a bezier handle
+
+`**_n** is the index of the point to which the Bezier handle belongs.
+**x and y** get added or subtracted to the current position of the handle
+**_handle** determines which of the two handles are being changed, either with the flow (towards the next point) or against the flow (towards the previous point)
+**_break** determines if the handle will move independently (true) or if the other handle will change its angle to be diametrically opposed (false)
+**_symmetric** determines if the other handle will change its length to be equal (true) or not (false)`
+
+### VectorBezierHandle(_n,_angle,_length,_handle=true,_break = false,_symmetric = true)
+> Changes the position of a bezier handle using angle and length from the control point
+
+`**_n** is the index of the point to which the Bezier handle belongs.
+**angle and length** are the new angle and length of the handle, relative to the control point
+**_handle** determines which of the two handles are being changed, either with the flow (towards the next point) or against the flow (towards the previous point)
+**_break** determines if the handle will move independently (true) or if the other handle will change its angle to be diametrically opposed (false)
+**_symmetric** determines if the other handle will change its length to be equal (true) or not (false)`
+
+
+### GetBezierHandleLength(_n,_handle=true)
+> Returns the length of a handle
+> Changes the position of a bezier handle using angle and length from the control point
+
+`**_n** is the index of the point to which the Bezier handle belongs`
+
+### GetBezierHandleAngle(_n,_handle=true)
+> Returns the angle of a handle
+> Changes the position of a bezier handle using angle and length from the control point
+
+`**_n** is the index of the point to which the Bezier handle belongs`
