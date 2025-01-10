@@ -19,3 +19,20 @@ Providing either one of these elements will generate the counter part. They can 
 The path within the PathPlus is a copy of the provided path, the original path is not referenced.
 
 Additionally a third collection will be created after assigning a new interpolation. This collection is called 'cache' and it contains several interpolated points along the line. When exporting the PathPlus, this is the collection that will be transformed into a path.
+
+***
+
+### Recreating the Polyline
+
+If you modify the path asset contained by PathPLus, you will need to regenerate the polyline. This is done by calling:
+
+`new_path.PathToPoly()`
+
+
+PathToPoly() has two default, bake_smooth (false by default) and keep_speed(true by default)
+
+`bake_smooth` will bake the curvature of a smooth path by creating points along it. This will not work if the path is linear.
+
+`keep_speed` will keep the speed values for each point present on the path, else it defaults to a speed value of 100.
+
+Regenerating the polyline will make the type reset to `LINEAR`
