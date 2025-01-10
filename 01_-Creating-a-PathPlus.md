@@ -36,3 +36,4 @@ PathToPoly() has two default, bake_smooth (false by default) and keep_speed(true
 `keep_speed` will keep the speed values for each point present on the path, else it defaults to a speed value of 100.
 
 Regenerating the polyline will make the type reset to `LINEAR`
+
