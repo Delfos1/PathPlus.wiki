@@ -1,4 +1,4 @@
-By default, GMs paths can only be linear or smooth. Smooth is not defined, but its a type of curve called a Quadratic B-Spline. This kind of spline is very smooth, but it doesn't go **through** the control points (the coordinates provided).
+By default, GMs paths can only be linear or smooth. _Smooth_ is not defined, but its a type of curve called a _Quadratic B-Spline_. This kind of spline is very smooth, but it doesn't go **through** the control points (the coordinates provided).
 With PathPlus you can have two more kinds of curves (or interpolations) that have different results.
 
 ***
