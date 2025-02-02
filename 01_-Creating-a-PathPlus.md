@@ -9,6 +9,7 @@ However, this will create an **empty** path. You will most likely want to **enha
 You can also provide a "polyline", which is an array of coordinates. The coordinates need to be formatted as structs, containing **at least** the variables **x, y and speed**, like this:
 
 `my_line = [{x:0,y:0,speed:100},{x:1,y:1,speed:100}, ... etc ]`
+`new_path =  new PathPlus(my_line)`
 
 Providing either one of these elements will generate the counter part. They can both be accessed like this:
 
