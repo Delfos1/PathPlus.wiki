@@ -6,9 +6,9 @@ However, this will create an empty path. You will most likely want to enhance an
 
 `new_path =  new PathPlus(Path)`
 
-You can also provide a "polyline", which is an array of coordinates. The coordinates need to be formatted as structs, containing at least the variables x and y, like this:
+You can also provide a "polyline", which is an array of coordinates. The coordinates need to be formatted as structs, containing **at least** the variables x, y and speed, like this:
 
-`my_line = [{x:0,y:0},{x:1,y:1}, ... ]`
+`my_line = [{x:0,y:0,speed:100},{x:1,y:1,speed:100}, ... etc ]`
 
 Providing either one of these elements will generate the counter part. They can both be accessed like this:
 
@@ -24,7 +24,7 @@ Additionally a third collection will be created after assigning a new interpolat
 
 ### Recreating the Polyline
 
-If you modify the path asset contained by PathPLus, you will need to regenerate the polyline. This is done by calling:
+If you modify the **path** asset contained by PathPLus, you will need to regenerate the **polyline**. This is done by calling:
 
 `new_path.PathToPoly()`
 
