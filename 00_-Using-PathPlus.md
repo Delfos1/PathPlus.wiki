@@ -8,36 +8,62 @@ The basic steps for using PathPlus are the same as when using paths.
 
 To use the results from PathPlus, you will need to use its getters.
 
-`GetLength()`
+### .GetLength
+`.GetLength()`
 
-Optional Arguments: _start The index of the point to which it will start measuring
+**Returns:**  Real (Pixel length) 
 
-_end   The index of the point to which it will stop measuring
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+| [_start]        |Integer        | The index of the point to which it will start measuring. _Defaults to 0_   |
+| [_end]          |Integer        | The index of the point to which it will stop measuring. _Defaults to the total length of the line_    |
 
-Returns: Real (pixel length)
+Gets the pixel length of the path. You can provide the `start` and `end` optional arguments to get the length of a specific segment of the polyline or the cache. The pixel length of the path is always stored in the variable `.pixel_length` of the PathPlus. By calling this function you can also regenerate the measurement of the path.
 
-`GetClosestPoint()`
+### .GetClosestPoint
+`.GetClosestPoint()`
 
-Argument: _n Position between 0 and 1 representing the extension of the path
+**Returns:** Integer (Point Index)
 
-Returns: Real (Point Index)
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+|_n | Real |Position between 0 and 1 representing the extension of the path |
 
-Gets the closest control point on the path. Returns an index from the polyline array
+Gets the closest point on the path. Returns an index from the polyline array.
 
-`GetClosestToCoord()`
+### .GetClosestToCoord
+`.GetClosestToCoord()`
 
-Arguments: _x Position x on room space
+**Returns:** Real (Point Index) or Real ( Normalized length of the path from 0 to 1 )
 
- 	   _y Position y on room space
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+| _x| Real | Position x on room space |
+|_y | Real | Position y on room space |
+| [_point_or_length] | Bool  | Whether to return a point index (true - default ) or a normalized length (false) |
+| [_use_cache] |  Bool   | Whether to use the cache (true) or the polyline (false - default) |
 
- Optional Arguments:  _point_or_length Whether to return a point index (true - default ) or a normalized length (false)
+Finds the closest point on the path to a room coordinate. It assumes the path has absolute coordinates. It can return an index for a point (either from the polyline or the cache) or a normalized length (from 0 to 1).
 
- 	             _use_cache Whether to use the cache (true) or the polyline (false - default)
+### .Sample
+`.Sample()`
 
-`Sample()`
+**Returns:** Struct ( The state of the path at the sampled point. Includes variables x, y, speed, normal, transversal )
 
- Argument: _n Position between 0 and 1 representing the extension of the path
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+| _n | Real | Position between 0 and 1 representing the extension of the path |
 
-`SampleFromCache()`
+Samples the path at the point *n* , between 0 and 1. It's more precise than sampling from the cache but slower.
 
- Argument: _n Position between 0 and 1 representing the extension of the path
+### .SampleFromCache
+`.SampleFromCache()`
+
+**Returns:** Struct ( The state of the path at the sampled point. Includes variables x, y, speed, normal, transversal )
+
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+| _n | Real | Position between 0 and 1 representing the extension of the path |
+
+Samples the path at the point *n* , between 0 and 1. It's less precise than sampling from the pure path but faster. 
+If the path has been modified and the cache is not updated, it will update the cache before retrieving the sample unless that option is turned off in the configuration.
