@@ -52,7 +52,7 @@ Removes the point or points on the polyline at the n position
 | y  | Real | New Y coordinate for the point n |
 | [speed] | Real | New speed percentual value for the point n. *By default the speed remains unchanged* |
 
-> Changes the point on the polyline at the n position
+Changes the point on the polyline at the n position
 
 ### .TranslatePoint
 `.TranslatePoint()`
