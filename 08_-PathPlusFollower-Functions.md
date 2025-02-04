@@ -13,7 +13,7 @@
 | ------------- | ------------- |:-------------:|
 | n | Real Between 0 and 1| Position along the path, 0 representing the start and 1 the end (in a closed path, 1 is also the first point) |
 
-Positions the Follower in the n point on the Path. 
+Positions the Follower in the n point on the Path. Setting a position will update `x`, `y` , `normal` and `transversal` .
 
 
 ### .SetDirection
