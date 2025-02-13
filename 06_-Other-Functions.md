@@ -30,10 +30,18 @@ Generates length, normal, transversal, and curve properties for the path. Only u
 | Argument      | Datatype      | Purpose       |
 | ------------- | ------------- |:-------------:|
 |[_precision]   | Integer       | Use a different precision than the one stored by the PathPlus  |
-|[_even_distribution]   | Bool  | Sample the inbetween points at approximately the same pixel distance. *Default: False* |
 |[_force]       | Bool          | Remake the cache regardless of the flag `_gen_cache`. *Default: False* |
 
 Generates the cache. PathPlus keeps track of changes, so it can safely be invoked every step even if there were no changes. It is usually invoked by default by any operations that require the cache, however this can be disabled in the configuration.
+
+### .GenerateCacheEven
+`.GenerateCacheEven()`
+
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+|[_pxlenght]   | Real       | The length in pixels to be used as a sampling distance  |
+
+Generates a cache disregarding the polyline points and sampling the path at even intervals. The resulting points might be closer or further away than intended as the sampling can literally "cut corners" and make the length of the path shorter or longer depending on the sampling length. Shorter sampling lengths will provide better definition. This function requires generating a cache previously, as it samples from the cache.
 
 ### .BakeToPath
 `.BakeToPath()`
