@@ -12,6 +12,18 @@ To use the results from PathPlus, you will need to use its getters.
 
 Gets the pixel length of the path. You can provide the `start` and `end` optional arguments to get the length of a specific segment of the polyline or the cache. The pixel length of the path is always stored in the variable `.pixel_length` of the PathPlus. By calling this function you can also regenerate the measurement of the path.
 
+### .GetPointLocation
+`.GetGetPointLocation()`
+
+**Returns:** Integer (Point Index)
+
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+|_i | Integer | Index of the point on the polyline |
+
+Gets the relative location of a point index `_i` in the polyline. Returns a normalized position in the path, from 0 to 1.
+
+
 ### .GetClosestPoint
 `.GetClosestPoint()`
 
