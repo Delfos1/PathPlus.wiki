@@ -2,7 +2,10 @@ Bezier curves have their own special functions for _handling_ the ... well... _*
 
 Handles are defined like the following:
 
-> (pointA)--->(h1) .......... (h2)<--(pointB)-->(h1) .......  (h2)<---(pointC)
+
+> (pointA)--->[A.h1] ----- [B.h2]<--(pointB)-->[B.h1] ------  [C.h2]<---(pointC)
+
+> h1 and h2 are the names of the handles, represented between brackets.
 
 Handles can be symmetric (both sides have the same length) and continuous (they are diametrically opposed to each-other) or asymmetric and "broken".
 "Broken" handles will make a sharp corner.
