@@ -33,7 +33,7 @@ This would update the instance to the `new_follower`'s `x` and `y` coordinates a
 
 ### Member Variables
 
-A PathPlus struct will contain the following variables:
+A `PathPlusFollower` struct will contain the following variables:
 
 | Variable      | Datatype      | Purpose       |
 | ------------- | ------------- |:-------------:|
