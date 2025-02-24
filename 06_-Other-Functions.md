@@ -72,3 +72,24 @@ Other things that can be activated from the config file are:
 * Show Point Speed
 
 All of these get activated by showing `_points`.
+
+### .AddNoise
+`.AddNoise()`
+
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+|amp | Real | The maximum amplitud of the noise |
+|[freq]| Real | The frequency of the noise, counted as every how many points the noise gets distributed. _Default: 1_ |
+
+This function adds random noise to the cache, using the default GM random functions. A frequency of 1 will apply noise to every single point, a frequency of 2 will apply noise every other point, lerping between them, and so on. The amplitud of the noise is applied on the normal axis of the point.
+The cache can be recreated to eliminate the noise, as the noise doesn't affect the polyline.
+
+### .Simplify
+`.Simplify()`
+
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+|[e] | Real | Number between 0 and 1 (representing 0 and the max distance between points on the path). 0 = no change, 1 = removes all but 2 points.  |
+
+
+Removes redundant points with the Ramer-Douglas-Pecker algorithm . By default, it tries to find a measured number that will work for most cases.
