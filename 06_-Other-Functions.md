@@ -1,5 +1,14 @@
 ### .Export
-`.Export()`
+`.Export(file)`
+
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+|[file] | String | Address and file name for saving the resource |
+
+Export a .pp (pathplus) file containing all of the pathplus properties. If left empty, it will prompt a save file dialogue.
+
+### .ExportToYY
+`.ExportToYY()`
 
 | Argument      | Datatype      | Purpose       |
 | ------------- | ------------- |:-------------:|
