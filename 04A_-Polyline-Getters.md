@@ -71,3 +71,17 @@ Samples the path at the point *n* , between 0 and 1. It's more precise than samp
 
 Samples the path at the point *n* , between 0 and 1. It's less precise than sampling from the pure path but faster. 
 If the path has been modified and the cache is not updated, it will update the cache before retrieving the sample unless that option is turned off in the configuration.
+
+### .GetBbox
+`.GetBbox()`
+
+**Returns:** Array [bbox_left,bbox_top,bbox_right,bbox_bottom]
+
+| Argument      | Datatype      | Purpose       |
+| ------------- | ------------- |:-------------:|
+| _padding| Real | Amount of padding to add to the bounding box, in pixels. Default: 0 |
+| _from | Real | Position between 0 and 1 representing the extension of the path. Default: 0 |
+| _to | Real | Position between 0 and 1 representing the extension of the path. Default: 1 |
+
+
+Generates a bounding box based on the cached or polyline points. The results are saved in the structs variables `bbox_bottom` `bbox_top` `bbox_left` and  `bbox_right`, and also returned as numbers in an array ordered as `[bbox_left,bbox_top,bbox_right,bbox_bottom]`.
